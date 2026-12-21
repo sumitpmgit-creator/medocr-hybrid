@@ -13,7 +13,7 @@
   "dependencies": {
     "@med-ocr/core": "workspace:*",
     "@med-ocr/parsing": "workspace:*",
-    "firebase": "^13.4.0",
+    "firebase": "^13.5.1",
     "pdfjs-dist": "^6.5.438"
   },
   "devDependencies": {
